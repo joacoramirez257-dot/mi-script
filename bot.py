@@ -10,7 +10,7 @@ import threading
 # ======================
 # ✅ DATOS DE TU BOT
 # ======================
-BOT_TOKEN = "9206385025:AAEviL_22d0wehmP0B7jvLkW3VT6lSM5uts"
+BOT_TOKEN = "9206385025:AAHzB9ptz7Q0gr26dD-wVE-kZR_pW1IszNw"
 ADMIN_ID = 8703701059
 NOMBRE_SCRIPT = "AmazonKey"
 URL_INSTALADOR = "https://raw.githubusercontent.com/joacoramirez257-dot/mi-script/ffd506805bf2cdbe2a6276dcb7863ff50f5703c4/instalar.sh"
